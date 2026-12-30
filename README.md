@@ -5,7 +5,7 @@
 <h3 align="center">I fix broken systems — then automate them so they stay fixed.</h3>
 
 <p align="center">
-  <a href="https://jaffar.website/">Website</a> ·
+  <a href="https://voxamaster.vercel.app/">Website</a> ·
   <a href="https://www.linkedin.com/in/jaffar0017/">LinkedIn</a> ·
   <a href="https://instagram.com/rebuiltincode">@rebuiltincode</a> ·
   <a href="mailto:jaffarshariff0017@gmail.com">Email</a>
