@@ -1,24 +1,50 @@
-# Jaffar Shariff
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Jaffar Shariff — Technical Operations & AI Automation, Founder of YTGen.space, Mysore, India" />
+</p>
 
-**Technical Operations & AI Automation · Founder, YTGen.space**
-Mysore, India
+<h3 align="center">I fix broken systems — then automate them so they stay fixed.</h3>
 
-I spent 3+ years as a Web Advisor at Newfold Digital (via GlowTouch / UnifyCX, 2022–2025), supporting hosting customers with WordPress, DNS, email, SSL, and Linux / cPanel issues. Since March 2025 I've been building AI automation and content-production systems at YTGen.space — Python workflows, REST API and webhook integrations, browser automation, and programmatic video rendering.
+<p align="center">
+  <a href="https://jaffar.website/">Website</a> ·
+  <a href="https://www.linkedin.com/in/jaffar0017/">LinkedIn</a> ·
+  <a href="https://instagram.com/rebuiltincode">@rebuiltincode</a> ·
+  <a href="mailto:jaffarshariff0017@gmail.com">Email</a>
+</p>
 
-## What I work with
+| 3+ years hosting support | Founder since Mar 2025 | Now building |
+|---|---|---|
+| Web Advisor, Newfold Digital — WordPress, DNS, email, SSL, Linux/cPanel | YTGen.space — AI automation & content pipelines | SceneRail, code-films, and automation tools |
 
-Python · TypeScript / JavaScript · PHP & WordPress · SQL · Linux · DNS & email troubleshooting · REST APIs, webhooks & OAuth · n8n
+## What I do
 
-## Featured projects
+| Technical Operations | AI Automation | Creative Coding |
+|---|---|---|
+| Debugging WordPress, DNS, email deliverability, and Linux hosting issues under pressure | Python workflows, REST APIs, webhooks, n8n, and browser automation that remove manual work | Programmatic video, 3D/2D films and worlds built with AI + code at [@rebuiltincode](https://instagram.com/rebuiltincode) |
 
-- **[SceneRail](https://github.com/jaffar-shariff/SceneRail)** — A code-first video studio for AI coding agents: turns a topic or script into a planned, narrated, captioned MP4 with motion design and render quality checks (Remotion + FFmpeg).
-- **[Wallet-Connect Scam Detector](https://github.com/jaffar-shariff/wallet-connect-scam-detector)** — Scans crypto websites for wallet-draining script patterns and returns a risk score with findings. Python, Streamlit, BeautifulSoup. [Live demo](https://wallet-connect-scam-detector.streamlit.app/)
-- **[Employee Mini ERP API](https://github.com/jaffar-shariff/employee-mini-erp-api)** — REST API for managing employees and departments, built with FastAPI, SQLite, and SQLAlchemy.
+## Featured builds
 
-## Currently
+<a href="https://github.com/jaffar-shariff/SceneRail">
+  <img src="https://raw.githubusercontent.com/jaffar-shariff/SceneRail/main/assets/scenerail-hero.svg" width="100%" alt="SceneRail — agent-native video production from story to verified MP4" />
+</a>
 
-Building automation products at YTGen.space and sharpening my Linux administration skills (Microsoft Applied Skills — Administer Active Directory Domain Services, in progress).
+**[SceneRail](https://github.com/jaffar-shariff/SceneRail)** — a code-first video studio for AI coding agents: topic or script in, planned, narrated, captioned MP4 out, with motion design and render quality checks before export. `Remotion · FFmpeg · Agent Skills`
 
-## Links
+| Project | What it does | Stack |
+|---|---|---|
+| **[Wallet-Connect Scam Detector](https://github.com/jaffar-shariff/wallet-connect-scam-detector)** | Scans crypto websites for wallet-draining script patterns, returns a risk score with findings. **[Live demo](https://wallet-connect-scam-detector.streamlit.app/)** | Python · Streamlit · BeautifulSoup |
+| **[Employee Mini ERP API](https://github.com/jaffar-shariff/employee-mini-erp-api)** | REST API for employees and departments, with filtering and soft deletes | FastAPI · SQLite · SQLAlchemy |
+| **[Crypto Portfolio API](https://github.com/jaffar-shariff/crypto-portfolio-api)** | Multi-user API for crypto portfolios with live USD valuation via CoinGecko | FastAPI · SQLAlchemy |
 
-[Website](https://jaffar.website/) · [LinkedIn](https://linkedin.com/in/jaffar0017) · [Email](mailto:jaffarshariff0017@gmail.com)
+## Toolbox
+
+`Python` `TypeScript` `JavaScript` `PHP / WordPress` `Linux` `SQL` `REST APIs` `Webhooks` `OAuth` `n8n` `Browser automation`
+
+## Changelog
+
+- **2022 – 2025** — Web Advisor, Newfold Digital (via GlowTouch / UnifyCX). Front-line hosting support: broken sites, DNS, email, SSL, migrations.
+- **Mar 2025 – present** — Founder, YTGen.space. AI automation, content-production pipelines, programmatic video.
+- **Now** — SceneRail, creative code-films, and Microsoft AD DS studies.
+
+---
+
+<p align="center"><sub>Automate the boring. Debug the rest.</sub></p>
