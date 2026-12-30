@@ -31,6 +31,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[VoxaMaster](https://github.com/jaffar-shariff/VoxaMaster-Website)** | Browser-only voiceover enhancement: Original vs Enhanced A/B, mastered WAV export, audio never leaves the device | Web Audio · JavaScript |
 | **[Wallet-Connect Scam Detector](https://github.com/jaffar-shariff/wallet-connect-scam-detector)** | Scans crypto websites for wallet-draining script patterns, returns a risk score with findings. **[Live demo](https://wallet-connect-scam-detector.streamlit.app/)** | Python · Streamlit · BeautifulSoup |
 | **[Employee Mini ERP API](https://github.com/jaffar-shariff/employee-mini-erp-api)** | REST API for employees and departments, with filtering and soft deletes | FastAPI · SQLite · SQLAlchemy |
 | **[Crypto Portfolio API](https://github.com/jaffar-shariff/crypto-portfolio-api)** | Multi-user API for crypto portfolios with live USD valuation via CoinGecko | FastAPI · SQLAlchemy |
