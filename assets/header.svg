@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Jaffar Shariff — Technical Operations and AI Automation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1a1033"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="0.55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" opacity="0.07"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <circle cx="1080" cy="-40" r="220" fill="#38bdf8" opacity="0.10"/>
+    <circle cx="120" cy="340" r="200" fill="#a78bfa" opacity="0.10"/>
+    <rect x="0" y="0" width="1200" height="5" fill="url(#accent)"/>
+    <text x="64" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#2dd4bf">$ whoami</text>
+    <text x="62" y="148" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="1" fill="#f0f6fc">JAFFAR SHARIFF</text>
+    <rect x="64" y="168" width="72" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="64" y="208" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#c9d1d9">Technical Operations &amp; AI Automation</text>
+    <text x="64" y="244" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Founder, YTGen.space&#160;&#160;·&#160;&#160;Mysore, India</text>
+    <text x="64" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#6e7681">python · wordpress · linux · apis · automation</text>
+    <g>
+      <rect x="800" y="58" width="336" height="204" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+      <rect x="800" y="58" width="336" height="36" rx="12" fill="#161b22"/>
+      <rect x="800" y="82" width="336" height="12" fill="#161b22"/>
+      <circle cx="824" cy="76" r="6" fill="#f87171"/>
+      <circle cx="846" cy="76" r="6" fill="#fbbf24"/>
+      <circle cx="868" cy="76" r="6" fill="#34d399"/>
+      <text x="890" y="81" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#8b949e">jaffar@ytgen: ~</text>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5">
+        <text x="824" y="128"><tspan fill="#2dd4bf">➜</tspan><tspan fill="#c9d1d9">  build --automate</tspan></text>
+        <text x="824" y="158" fill="#8b949e">  ✓ pipelines shipped</text>
+        <text x="824" y="186" fill="#8b949e">  ✓ videos rendered</text>
+        <text x="824" y="214" fill="#8b949e">  ✓ systems debugged</text>
+        <text x="824" y="244"><tspan fill="#2dd4bf">➜</tspan><tspan fill="#c9d1d9">  </tspan><tspan fill="#a78bfa">▊</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
